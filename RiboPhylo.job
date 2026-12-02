@@ -1,0 +1,12 @@
+#!/bin/bash
+#SBATCH --time=4:05:00 # days-hh:mm:ss
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=20
+#SBATCH --mem-per-cpu=2625 # megabytes
+#SBATCH --partition=bio
+
+
+module --ignore-cache load Nextflow/21.08.0
+
+nextflow run main.nf --kingdom Bacteria --queries='queries_test.idl' \
+--genome_path='genomes' --cpu=20  --list='corelist' --proteome_path='./proteomes' -resume

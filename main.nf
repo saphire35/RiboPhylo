@@ -83,7 +83,7 @@ include { ProteomeCheck } from './modules/proteome.nf'
 include { RiboDBSetUp } from './modules/ribodb.nf'
 include { SetupTaxonomy } from './modules/taxo.nf'
 include { RiboDBFortytwo } from './modules/fortytwo.nf'
-include { Mafft } from './modules/maft.nf'
+include { Mafft } from './modules/mafft.nf'
 include { Scafos } from './modules/scafos.nf'
 include { RaxmlReferenceTree } from './modules/raxml.nf'
 
